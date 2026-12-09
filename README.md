@@ -1,41 +1,59 @@
-Configurando uma instância de Banco de Dados na Azure
+# Ricardo da Silva Santos
 
-No tópico foi falar dos tipos de serviços em nuvem como PaaS, SaaS e IaaS.
+**Técnico / Analista de Informática há mais de 8 anos · Programador DEV · Jornalista, escritor e Professor de Informática**
 
-Na criação de máquinas virtuais temos muitos detalhes.
+Sou o Ricardo, de São Paulo. Trabalho com suporte e infraestrutura de TI e programo nas horas vagas — jogos, bots e ferramentas que resolvem problemas reais. Este perfil reúne meus projetos.
 
-sendo eles images x tamanho, ou seja dependendo do tipo da imagem, o mesmo já traz o valor que será gasto mensal em caso de mater a máquina 
-em funcionamento.
+## Projetos em destaque
 
-Tudo o que for criar é minha responsabilidade como infraestrutura.
+### Sistema de Empréstimo de Notebooks — Faculdade Sírio-Libanês
+Sistema web para gerenciar o empréstimo de notebooks da faculdade.
+- **O que foi usado:** TypeScript, Vite, React 19, Firebase (Firestore + Auth)
+- **Hospedagem:** Vercel
+- **Repositório:** [Steineleco/sistema-emprestimo-notebooks-faculdade-sirio-libanes](https://github.com/Steineleco/sistema-emprestimo-notebooks-faculdade-sirio-libanes)
+- **No ar:** [sistema-emprestimo-notebooks-faculd.vercel.app](https://sistema-emprestimo-notebooks-faculd.vercel.app)
 
-Na aba de discos podem ser adicionados mais discos caso se faça necessário além do padrão
+### quicklinks-telegram-bot
+Bot de Telegram que salva links com categoria e organiza tudo em banco de dados.
+- **O que foi usado:** Node.js, Telegram Bot API, SQLite (migrado de Firestore)
+- **Repositório:** [Steineleco/quicklinks-telegram-bot](https://github.com/Steineleco/quicklinks-telegram-bot)
 
-Parte de redes, onde pode ser criado uma VPN, redes virtuais, endereçamento, se a máquina vai estar exposta para a internet ou não.
+### site-betel
+Site institucional estático.
+- **O que foi usado:** HTML, CSS, JavaScript
+- **Hospedagem:** Vercel
+- **Repositório:** [Steineleco/site-betel](https://github.com/Steineleco/site-betel)
+- **No ar:** [site-betel.vercel.app](https://site-betel.vercel.app)
 
-Parte de gerenciamento se vai habilibar a proteção da VM ou não, como vai funcionar a conexão, hora de reinicialização automática, para 
-melhor performance da máquina, se vai habilitar o desligamento automático ou não.
+### Obsidian-Telemetry
+Painel de observabilidade de frotas.
+- **O que foi usado:** Vite
+- **Hospedagem:** Vercel
+- **No ar:** [obsidian-telemetry.vercel.app](https://obsidian-telemetry.vercel.app)
 
-==========================================================================================================================================
+### Neon-Horizon
+Projeto web em Vite.
+- **O que foi usado:** Vite
+- **Hospedagem:** Vercel
+- **No ar:** [neon-horizon.vercel.app](https://neon-horizon.vercel.app)
 
-A criação de um banco de dados:
+### reservas-de-salas-auto-atendimento
+Sistema de reserva de salas com autoatendimento.
+- **O que foi usado:** Vite
+- **Hospedagem:** Vercel
+- **No ar:** [reservas-de-salas-auto-atendimento.vercel.app](https://reservas-de-salas-auto-atendimento.vercel.app)
 
-assinatura, grupo de recursos.
+### Outros projetos
+- **3D-Sunset-Street-Jam** — Vite
+- **-teris-Ilhas-do-Vento** — Vite
+- **Lascar-Brando** — Vite
 
-nome do banco de dados
+## Em desenvolvimento
 
-criar um servidor simbolico
+### Relévex
+Assistente estilo Jarvis que orquestra várias IAs para pesquisar, criar e executar tarefas — com aprovação humana antes de qualquer ação importante.
+- **O que foi usado:** TypeScript, Claude, ChatGPT, DeepSeek, Perplexity, Firebase
 
-método de autenticação
+## Tecnologias
 
-definir admnistrador
-
-modelo de redundância do armazenamento do backup
-
-ao montar a vm o sistema te dá uma previsão de custo mensal.
-
-todo cenário de gerenciamento está assossiado ao modelo de serviço, quanto mais estiver envolvido mais a Microsoft estará e vice versa.
-
-Infraestrutura como serviço é o que sempre demanda do nosso lado, fazer ajuste, manutenção e configuração.
-
-O modelo que dá menos dor de cabeça é o software como serviço.
+TypeScript · JavaScript · React · Vite · Node.js · Firebase · SQLite · Telegram Bot API · Vercel · GitHub · Azure
