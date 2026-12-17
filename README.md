@@ -81,7 +81,7 @@ Site institucional estático.
 - **O que foi usado:** HTML, CSS, JavaScript
 - **Hospedagem:** Vercel
 - **Repositório:** [Steineleco/site-betel](https://github.com/Steineleco/site-betel)
-- **No ar:** [site-betel.vercel.app](https://site-betel.vercel.app)
+- **No ar:** [site-betel-seven.vercel.app](https://site-betel-seven.vercel.app)
 
 ## 🚀 Em desenvolvimento
 
