@@ -29,20 +29,30 @@ Profissional de TI com mais de 8 anos de experiência em suporte técnico, infra
 | **quicklinks-telegram-bot** | Bot de Telegram que salva e organiza links em SQLite. Node.js. | [Repositório](https://github.com/Steineleco/quicklinks-telegram-bot) |
 | **site-betel** | Site institucional estático, rápido e responsivo. HTML, CSS, JavaScript. | [Abrir](https://site-betel-seven.vercel.app) · [Repositório](https://github.com/Steineleco/site-betel) |
 
-### Jogos e quizzes no ar
+### Jogos e quizzes no ar (18)
 
 | Jogo | Link |
 |---|---|
 | **Bingão do Tenente** — bingo com cartelas por QR Code, sorteio e Hall da Fama | [Jogar](https://bingao-do-tenente.vercel.app) |
+| **Rato Ladrão** — furtividade cartoon: ratinho contra gato | [Jogar](https://rato-ladrao.vercel.app) |
+| **Argolas no Parque 3D** — arremesso de argolas com física | [Jogar](https://argolas-3d.vercel.app) |
+| **Presa Dourada** — arena 3D, lobo por fúria, ondas e chefe | [Jogar](https://presa-dourada.vercel.app) |
 | **Aurelia Hex** — estratégia tática 3D em grade hexagonal | [Jogar](https://aurelia-hex.vercel.app) |
 | **Éteris: Ilhas do Vento** — aventura 3D | [Jogar](https://eteris-ilhas-do-vento.vercel.app) |
 | **Lascar Brando** — corrida 3D | [Jogar](https://lascar-brando.vercel.app) |
+| **3D Sunset Street Jam** — corrida urbana 3D | [Jogar](https://sunset-street-jam.vercel.app) |
+| **Neon Horizon** — corrida neon 3D | [Jogar](https://neon-horizon.vercel.app) |
+| **Rua Neon 3D** — corrida neon 3D | [Jogar](https://rua-neon-3d.vercel.app) |
+| **Arena Polar** — hóquei no gelo 3D | [Jogar](https://arena-polar.vercel.app) |
+| **Caça-Vírus Neon 3D** — ação neon contra vírus | [Jogar](https://caca-virus-neon-3d.vercel.app) |
+| **Jogo Escaravelhos** — aventura 3D | [Jogar](https://jogo-escaravelhos.vercel.app) |
+| **Word Hunter 3D** — caça-palavras com categorias e exportação HTML | [Jogar](https://word-hunter-3d.vercel.app) |
 | **Eco de Voz** — jogo de voz com login Google e ranking | [Jogar](https://eco-de-voz.vercel.app) |
 | **Stop Arena** — jogo de palavras em tempo real, com salas e votação | [Jogar](https://stop-arena.vercel.app) |
 | **The Last Race of Live 3D** — corrida 3D | [Jogar](https://the-last-race-of-live.vercel.app) |
 | **Quiz Bíblico** — quiz com login e ranking | [Jogar](https://quizbiblico-three.vercel.app/login) |
 
-Outros jogos em desenvolvimento/validação: Rato Ladrão, Argolas no Parque 3D, Presa Dourada, Word Hunter 3D, Força Infinita, 3D Sunset Street Jam, Neon Horizon e Jogo Escaravelhos — todos com README, revisão de segurança e roteiro de melhorias (V1.1).
+Em desenvolvimento/validação: Força Infinita, Virox 3D, Cripta de Ferro e Caça-Vírus Neon (versão alternativa) — todos com README, revisão de segurança e roteiro de melhorias (V1.1).
 
 > Parte dos repositórios é privada porque contém sistemas internos de trabalho. Os links acima são as versões publicadas para demonstração.
 
@@ -61,4 +71,4 @@ Outros jogos em desenvolvimento/validação: Rato Ladrão, Argolas no Parque 3D,
 ## Contato
 
 - GitHub: [github.com/Steineleco](https://github.com/Steineleco)
-- LinkedIn: conecte-se comigo e veja estes projetos na seção **Projetos** do meu perfil.
+- LinkedIn: [linkedin.com/in/ricardo-silva-santos-a2239390](https://www.linkedin.com/in/ricardo-silva-santos-a2239390/)
